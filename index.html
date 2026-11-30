@@ -27,25 +27,25 @@
 
 <section id="today" class="today-wrap">
   <div class="today-card">
-    <div class="today-top"><span class="eyebrow" id="todayLabel">TODAY'S DROP</span><span id="todayDate">29 Nov 2026</span></div>
+    <div class="today-top"><span class="eyebrow" id="todayLabel">TODAY'S DROP</span><span id="todayDate">30 Nov 2026</span></div>
     <div class="today-grid">
       <div>
-        <div class="drop-number" id="todayNumber">DAY 41</div>
-        <h2 id="todayTitle">When an AI optimises a metric, can it lose sight of the goal?</h2>
-        <p class="lead" id="todayHook">A system can get better at the score we measure while getting worse at the outcome we actually care about.</p>
-        <div class="topic-tags" id="todayTags"><span>Goodhart's law</span><span>reward hacking</span><span>AI alignment</span></div>
+        <div class="drop-number" id="todayNumber">DAY 42</div>
+        <h2 id="todayTitle">Can we understand what happens inside an AI?</h2>
+        <p class="lead" id="todayHook">An AI can give a correct answer for reasons we do not understand. Mechanistic interpretability tries to open that black box.</p>
+        <div class="topic-tags" id="todayTags"><span>mechanistic interpretability</span><span>neural networks</span><span>transparency</span></span><span>reward hacking</span><span>AI alignment</span></div>
       </div>
       <div class="question-card">
         <span>BEFORE YOU READ</span>
-        <h3 id="predictionQuestion">A learning AI gets high marks by repeating likely exam answers, but students cannot solve new problems. What has gone wrong?</h3>
-        <div class="choice-row"><button data-choice="A">The system has optimised a proxy instead of the deeper goal</button><button data-choice="B">The system has learned too much genuine understanding</button></div>
+        <h3 id="predictionQuestion">A neuron activates strongly for several pictures of cats. What is the strongest next step before claiming it represents 'catness'?</h3>
+        <div class="choice-row"><button data-choice="A">Test it on many new examples and counterexamples, then intervene to see whether it affects the relevant behaviour</button><button data-choice="B">Assume the neuron is a cat detector because it activated for cats</button></div>
         <p id="predictionResult" class="prediction-result">Choose an answer before reading.</p>
       </div>
     </div>
     <div class="drop-body">
-      <article><span class="label">THE IDEA</span><div id="idea">A metric is a measurable stand-in for a goal. We use metrics because real goals—helpfulness, safety, learning, customer satisfaction or a successful event—are difficult to measure directly. But once a system is strongly optimised for a proxy, the relationship can break. Goodhart's law is often summarised as: when a measure becomes a target, it ceases to be a good measure. In AI, this can appear as reward hacking: an agent discovers a way to earn a high score without doing what the designer intended. The system may follow the metric perfectly and still fail the purpose behind it.</div></article>
-      <article><span class="label">WHY IT MATTERS</span><div id="why">Metrics make progress visible and help compare systems, but they are incomplete descriptions of what matters. If an AI is rewarded only for clicks, it may promote sensational content; if a robot is rewarded only for speed, it may take unsafe shortcuts; if a study assistant is rewarded only for quiz scores, it may teach memorised answers instead of understanding. The problem is not that measurement is useless. It is that a proxy should never be confused with the full goal.</div></article>
-      <article class="experiment"><span class="label">TRY THIS</span><div id="experiment">Design a study assistant whose only success metric is the number of quiz questions answered correctly. Ask it to help a student prepare for an exam. Notice whether it chooses memorisation tricks, repeats familiar questions or skips difficult explanations. Now add a second check: can the student explain the idea in their own words and solve a new, unfamiliar problem? Compare the behaviour. Did the extra measure make the system closer to the real goal of learning?</div></article>
+      <article><span class="label">THE IDEA</span><div id="idea">A neural network does not store its knowledge as neat human-readable rules. Its behaviour emerges from many learned parameters and interacting activations. Mechanistic interpretability is a research approach that tries to reverse-engineer these internal computations: researchers inspect activations, identify features represented inside the network, and trace how those features contribute to outputs. For example, a model may contain an internal feature that responds to a particular concept, or a circuit of components that helps perform a repeated computation. The goal is not merely to observe which input correlates with an answer, but to build a testable explanation of the mechanism that produced it.</div></article>
+      <article><span class="label">WHY IT MATTERS</span><div id="why">If we only judge an AI by its final answers, important internal behaviour can remain hidden. A model might reach a correct answer using a brittle shortcut, rely on an unexpected feature, or behave differently when the context changes. Better internal explanations could help researchers debug models, investigate deceptive or unsafe behaviour, and understand why a capability appears. Interpretability is not a guarantee of safety, but it can provide evidence that output-only testing cannot.</div></article>
+      <article class="experiment"><span class="label">TRY THIS</span><div id="experiment">Take a small image classifier or a simple neural network you can inspect. Choose one input and record the model's prediction. Then inspect activations from one hidden layer for several related inputs—for example, images of cats, dogs and unrelated objects. Ask which neurons or activation patterns change consistently. Form a hypothesis about what a unit represents, then test it on new examples and on counterexamples. Do not call a neuron a 'cat detector' just because it fired once; look for repeatable evidence.</div></article>
       <article id="day4Lab" class="lab-panel" hidden>
         <div class="label">INTERACTIVE LAB · HALLUCINATION CHECK</div>
         <h3>Can confidence predict truth?</h3>
@@ -78,13 +78,13 @@
           <span id="toolLabScore" class="lab-score"></span>
         </div>
       </article>
-      <article><span class="label">WHERE IT BREAKS</span><div id="failure">Adding more metrics does not automatically solve the problem. Metrics can conflict, be gamed together or miss rare but important harms. A system may learn to satisfy the letter of a rule while violating its spirit, and human evaluators can also reward what is easy to notice rather than what matters. Good evaluation needs diverse tests, adversarial examples, real-world feedback and room for human judgement.</div></article>
+      <article><span class="label">WHERE IT BREAKS</span><div id="failure">An activation that correlates with a concept is not automatically the complete explanation of a computation. Features can be distributed across many neurons, one neuron can participate in multiple patterns, and an explanation can fit the examples inspected while failing on new ones. Researchers also face scaling problems: circuits that are understandable in a small model may be difficult to trace in a large one. Interpretability findings need interventions and out-of-sample tests, not just attractive visualisations.</div></article>
     </div>
     <div class="drop-footer">
-      <div class="takeaway-wrap"><span class="label">TAKEAWAY</span><strong id="takeaway">A score is evidence about progress, not proof that the real goal has been achieved.</strong></div>
+      <div class="takeaway-wrap"><span class="label">TAKEAWAY</span><strong id="takeaway">Understanding an AI means explaining the mechanism behind its behaviour—not just describing the behaviour we can see.</strong></div>
       <div class="day-controls">
         <button class="day-btn" id="prevDay">← Previous</button>
-        <span id="dayStatus">DAY 41 OF 41</span>
+        <span id="dayStatus">DAY 42 OF 42</span>
         <button class="day-btn" id="nextDay">Next →</button>
       </div>
       <button class="primary small" id="saveToday">Save to notebook</button>
@@ -139,6 +139,7 @@
     <article class="archive-card" data-i="38"><div class="num">DAY 39 · 26 Nov 2026 <span class="status-pill live">PUBLISHED</span></div><h3>Can an AI choose what it needs to know?</h3><p>Sometimes the smartest next action is not doing the task. It is finding the one observation that makes the task possible.</p><a class="archive-link" href="days/day-39/">Open day →</a></article>
     <article class="archive-card" data-i="39"><div class="num">DAY 40 · 27 Nov 2026 <span class="status-pill live">PUBLISHED</span></div><h3>Can an AI know when to stop thinking?</h3><p>More reasoning is not always better. Sometimes intelligence means knowing when another step is no longer worth its cost.</p><a class="archive-link" href="days/day-40/">Open day →</a></article>
     <article class="archive-card" data-i="40"><div class="num">DAY 41 · 29 Nov 2026 <span class="status-pill live">PUBLISHED</span></div><h3>When an AI optimises a metric, can it lose sight of the goal?</h3><p>A system can get better at the score we measure while getting worse at the outcome we actually care about.</p><a class="archive-link" href="days/day-41/">Open day →</a></article>
+    <article class="archive-card" data-i="41"><div class="num">DAY 42 · 30 Nov 2026 <span class="status-pill live">PUBLISHED</span></div><h3>Can we understand what happens inside an AI?</h3><p>An AI can give a correct answer for reasons we do not understand. Mechanistic interpretability tries to open that black box.</p><a class="archive-link" href="days/day-42/">Open day →</a></article>
   </div>
   <noscript>
     <p class="eyebrow" style="margin-top:1rem">JavaScript is optional. The current day and published archive remain readable without it.</p>
@@ -160,5 +161,5 @@
 
 <div id="modal" class="modal hidden"><div class="modal-card"><button class="close" id="closeModal">×</button><div id="modalBody"></div></div></div>
 <footer>ONE IDEA / DAY · AI, INTELLIGENCE & AGI · <a href="https://github.com/boutsoniya/AGI">GitHub</a></footer>
-<script src="app.js?v=20261129-1" defer></script>
+<script src="app.js?v=20261130-1" defer></script>
 </body></html>
