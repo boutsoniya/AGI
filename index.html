@@ -27,25 +27,25 @@
 
 <section id="today" class="today-wrap">
   <div class="today-card">
-    <div class="today-top"><span class="eyebrow" id="todayLabel">TODAY'S DROP</span><span id="todayDate">2 Dec 2026</span></div>
+    <div class="today-top"><span class="eyebrow" id="todayLabel">TODAY'S DROP</span><span id="todayDate">5 Dec 2026</span></div>
     <div class="today-grid">
       <div>
-        <div class="drop-number" id="todayNumber">DAY 43</div>
-        <h2 id="todayTitle">Can an AI understand what someone else believes?</h2>
-        <p class="lead" id="todayHook">The world contains facts. Other people contain beliefs—and those beliefs can be wrong.</p>
-        <div class="topic-tags" id="todayTags"><span>theory of mind</span><span>social reasoning</span><span>belief tracking</span></div>
+        <div class="drop-number" id="todayNumber">DAY 44</div>
+        <h2 id="todayTitle">Can an AI explain what would have happened otherwise?</h2>
+        <p class="lead" id="todayHook">Knowing what happened is not the same as knowing what caused it—or what would have happened if one thing changed.</p>
+        <div class="topic-tags" id="todayTags"><span>counterfactual reasoning</span><span>causal inference</span><span>decision-making</span></div>
       </div>
       <div class="question-card">
         <span>BEFORE YOU READ</span>
-        <h3 id="predictionQuestion">Maya did not see Arjun move her keys from the drawer to a bag. Where should an AI predict Maya will look first?</h3>
-        <div class="choice-row"><button data-choice="A">In the drawer, where she last saw them</button><button data-choice="B">In the bag, where the keys really are</button></div>
+        <h3 id="predictionQuestion">A city notices that streets with more police patrols also have more reported crime. What can we conclude from this correlation alone?</h3>
+        <div class="choice-row"><button data-choice="A">Not enough to know whether patrols increase crime; higher-crime areas may receive more patrols</button><button data-choice="B">Police patrols definitely cause more crime</button></div>
         <p id="predictionResult" class="prediction-result">Choose an answer before reading.</p>
       </div>
     </div>
     <div class="drop-body">
-      <article><span class="label">THE IDEA</span><div id="idea">Theory of mind is the ability to reason about another person's beliefs, knowledge, intentions and perspective. These mental states can differ from reality and from what the observer knows. Imagine that Maya puts her keys in a drawer and leaves. Arjun moves them into a bag. When Maya returns, where will she look? A system must track what Maya saw and what she did not see—not simply answer from the current state of the world. For AI, this is a test of perspective tracking: represent who knows what, how they learned it, and whether their information is outdated.</div></article>
-      <article><span class="label">WHY IT MATTERS</span><div id="why">Human collaboration depends on predicting what others know, misunderstand or intend. An assistant that tracks a user's perspective could explain a concept at the right level, anticipate confusion, or coordinate tasks more effectively. But passing a story-based test does not prove human-like understanding; it may reveal a learned pattern that works only in familiar formats.</div></article>
-      <article class="experiment"><span class="label">TRY THIS</span><div id="experiment">Create five short stories in which one character misses an important event: an object is moved, a message is not delivered, or a rule changes while someone is absent. Ask an AI what the character will believe and what they will do next. Then change who witnessed each event while keeping the final reality identical. Check whether the answer follows the character's information rather than the facts the AI itself can see.</div></article>
+      <article><span class="label">THE IDEA</span><div id="idea">Counterfactual reasoning asks us to imagine an alternative to what actually happened: if the rain had stopped, would the match have continued? If a delivery had left earlier, would it have arrived on time? Causal reasoning separates observing that two things occur together from testing whether changing one would change the other. In causal inference, an intervention is often written as do(X = x): instead of merely observing X, we deliberately set it and examine the consequences. A counterfactual goes one step further: given the actual situation, what would the outcome have been under a different choice?</div></article>
+      <article><span class="label">WHY IT MATTERS</span><div id="why">An AI assistant that can reason about alternatives could help compare policies, debug failures, assess decisions and explain risks. It could ask not only 'what happened?' but 'which factor made a difference?' This matters in medicine, engineering, finance and everyday planning, where decisions depend on causes rather than correlations. Reliable counterfactuals can also make recommendations more useful: they reveal what might change the outcome.</div></article>
+      <article class="experiment"><span class="label">TRY THIS</span><div id="experiment">Give an AI a small scenario: a student missed a train because they left home late and the road was congested. Ask what would have happened if they had left 15 minutes earlier. Then change one factor at a time: the road is clear, the train is delayed, or the student leaves earlier but takes a slower route. Ask it to state its assumptions and distinguish what is known from what it is estimating. Check whether its conclusion changes for the right reason.</div></article>
       <article id="day4Lab" class="lab-panel" hidden>
         <div class="label">INTERACTIVE LAB · HALLUCINATION CHECK</div>
         <h3>Can confidence predict truth?</h3>
@@ -78,13 +78,13 @@
           <span id="toolLabScore" class="lab-score"></span>
         </div>
       </article>
-      <article><span class="label">WHERE IT BREAKS</span><div id="failure">Language models can exploit wording patterns, rely on stereotypes about what people usually do, or confuse a character's belief with reality. They may succeed on familiar false-belief questions and fail when the story is longer, distractions are added, or several people have different information. A correct answer is a behavioural clue—not direct access to the model's internal understanding.</div></article>
+      <article><span class="label">WHERE IT BREAKS</span><div id="failure">Counterfactual answers can sound convincing while relying on invented assumptions. Real situations contain hidden variables, interacting causes and uncertainty. Changing one factor may also change others. A model may confuse correlation with causation, overlook alternative explanations, or claim certainty about an event that can never be observed. Good causal reasoning needs an explicit model, evidence and honest limits.</div></article>
     </div>
     <div class="drop-footer">
-      <div class="takeaway-wrap"><span class="label">TAKEAWAY</span><strong id="takeaway">To reason about another mind, an AI must track that person's information—not just the world's current state.</strong></div>
+      <div class="takeaway-wrap"><span class="label">TAKEAWAY</span><strong id="takeaway">A useful explanation does more than describe what happened: it tests which changes would have made a difference.</strong></div>
       <div class="day-controls">
         <button class="day-btn" id="prevDay">← Previous</button>
-        <span id="dayStatus">DAY 43 OF 43</span>
+        <span id="dayStatus">DAY 44 OF 44</span>
         <button class="day-btn" id="nextDay">Next →</button>
       </div>
       <button class="primary small" id="saveToday">Save to notebook</button>
@@ -141,6 +141,7 @@
     <article class="archive-card" data-i="40"><div class="num">DAY 41 · 29 Nov 2026 <span class="status-pill live">PUBLISHED</span></div><h3>When an AI optimises a metric, can it lose sight of the goal?</h3><p>A system can get better at the score we measure while getting worse at the outcome we actually care about.</p><a class="archive-link" href="days/day-41/">Open day →</a></article>
     <article class="archive-card" data-i="41"><div class="num">DAY 42 · 30 Nov 2026 <span class="status-pill live">PUBLISHED</span></div><h3>Can we understand what happens inside an AI?</h3><p>An AI can give a correct answer for reasons we do not understand. Mechanistic interpretability tries to open that black box.</p><a class="archive-link" href="days/day-42/">Open day →</a></article>
     <article class="archive-card" data-i="42"><div class="num">DAY 43 · 2 Dec 2026 <span class="status-pill live">PUBLISHED</span></div><h3>Can an AI understand what someone else believes?</h3><p>The world contains facts. Other people contain beliefs—and those beliefs can be wrong.</p><a class="archive-link" href="days/day-43/">Open day →</a></article>
+    <article class="archive-card" data-i="43"><div class="num">DAY 44 · 5 Dec 2026 <span class="status-pill live">PUBLISHED</span></div><h3>Can an AI explain what would have happened otherwise?</h3><p>Knowing what happened is not the same as knowing what caused it—or what would have happened if one thing changed.</p><a class="archive-link" href="days/day-44/">Open day →</a></article>
   </div>
   <noscript>
     <p class="eyebrow" style="margin-top:1rem">JavaScript is optional. The current day and published archive remain readable without it.</p>
@@ -162,5 +163,5 @@
 
 <div id="modal" class="modal hidden"><div class="modal-card"><button class="close" id="closeModal">×</button><div id="modalBody"></div></div></div>
 <footer>ONE IDEA / DAY · AI, INTELLIGENCE & AGI · <a href="https://github.com/boutsoniya/AGI">GitHub</a></footer>
-<script src="app.js?v=20261202-1" defer></script>
+<script src="app.js?v=20261205-1" defer></script>
 </body></html>
