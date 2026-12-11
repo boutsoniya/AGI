@@ -27,25 +27,25 @@
 
 <section id="today" class="today-wrap">
   <div class="today-card">
-    <div class="today-top"><span class="eyebrow" id="todayLabel">TODAY'S DROP</span><span id="todayDate">5 Dec 2026</span></div>
+    <div class="today-top"><span class="eyebrow" id="todayLabel">TODAY'S DROP</span><span id="todayDate">12 Dec 2026</span></div>
     <div class="today-grid">
       <div>
-        <div class="drop-number" id="todayNumber">DAY 44</div>
-        <h2 id="todayTitle">Can an AI explain what would have happened otherwise?</h2>
-        <p class="lead" id="todayHook">Knowing what happened is not the same as knowing what caused it—or what would have happened if one thing changed.</p>
-        <div class="topic-tags" id="todayTags"><span>counterfactual reasoning</span><span>causal inference</span><span>decision-making</span></div>
+        <div class="drop-number" id="todayNumber">DAY 46</div>
+        <h2 id="todayTitle">Can an AI discover something it was never taught?</h2>
+        <p class="lead" id="todayHook">An intelligent system should do more than retrieve known answers. Can it form a new hypothesis, test it, and change its mind when the evidence disagrees?</p>
+        <div class="topic-tags" id="todayTags"><span>AI for science</span><span>hypothesis generation</span><span>experimental reasoning</span></div>
       </div>
       <div class="question-card">
         <span>BEFORE YOU READ</span>
-        <h3 id="predictionQuestion">A city notices that streets with more police patrols also have more reported crime. What can we conclude from this correlation alone?</h3>
-        <div class="choice-row"><button data-choice="A">Not enough to know whether patrols increase crime; higher-crime areas may receive more patrols</button><button data-choice="B">Police patrols definitely cause more crime</button></div>
+        <h3 id="predictionQuestion">An AI proposes a new explanation for a pattern. What is the strongest next step?</h3>
+        <div class="choice-row"><button data-choice="A">Ask it to make the explanation sound more convincing</button><button data-choice="B">Derive a testable prediction that could disprove it</button></div>
         <p id="predictionResult" class="prediction-result">Choose an answer before reading.</p>
       </div>
     </div>
     <div class="drop-body">
-      <article><span class="label">THE IDEA</span><div id="idea">Counterfactual reasoning asks us to imagine an alternative to what actually happened: if the rain had stopped, would the match have continued? If a delivery had left earlier, would it have arrived on time? Causal reasoning separates observing that two things occur together from testing whether changing one would change the other. In causal inference, an intervention is often written as do(X = x): instead of merely observing X, we deliberately set it and examine the consequences. A counterfactual goes one step further: given the actual situation, what would the outcome have been under a different choice?</div></article>
-      <article><span class="label">WHY IT MATTERS</span><div id="why">An AI assistant that can reason about alternatives could help compare policies, debug failures, assess decisions and explain risks. It could ask not only 'what happened?' but 'which factor made a difference?' This matters in medicine, engineering, finance and everyday planning, where decisions depend on causes rather than correlations. Reliable counterfactuals can also make recommendations more useful: they reveal what might change the outcome.</div></article>
-      <article class="experiment"><span class="label">TRY THIS</span><div id="experiment">Give an AI a small scenario: a student missed a train because they left home late and the road was congested. Ask what would have happened if they had left 15 minutes earlier. Then change one factor at a time: the road is clear, the train is delayed, or the student leaves earlier but takes a slower route. Ask it to state its assumptions and distinguish what is known from what it is estimating. Check whether its conclusion changes for the right reason.</div></article>
+      <article><span class="label">THE IDEA</span><div id="idea">Scientific discovery is a cycle: observe a pattern, propose an explanation, derive a prediction, test it, and revise the explanation. AI can contribute at several stages. It can search large bodies of research, identify patterns in data, suggest candidate hypotheses, help design experiments, or analyse results. But a plausible hypothesis is not a discovery. The key step is connecting an idea to a test whose outcome could support or challenge it. A system that only produces impressive-sounding explanations is generating possibilities; a system that exposes those possibilities to evidence is participating in discovery.</div></article>
+      <article><span class="label">WHY IT MATTERS</span><div id="why">Many research problems involve more possible explanations than a person can examine manually. AI could help scientists explore chemical candidates, search biological relationships, analyse telescope data, or propose experiments. The opportunity is not to replace scientific judgement, but to widen the set of questions researchers can investigate and reduce the time between an observation and a useful test.</div></article>
+      <article class="experiment"><span class="label">TRY THIS</span><div id="experiment">Choose a small dataset with a clear measurable outcome. Ask an AI to identify one surprising pattern and propose two competing explanations. For each explanation, require a prediction that would differ between them. Then design the smallest experiment or data check that could distinguish the predictions. Before looking at the result, write down what outcome would make you reject each explanation. Finally, test it and see whether the AI updates its claim.</div></article>
       <article id="day4Lab" class="lab-panel" hidden>
         <div class="label">INTERACTIVE LAB · HALLUCINATION CHECK</div>
         <h3>Can confidence predict truth?</h3>
@@ -78,13 +78,13 @@
           <span id="toolLabScore" class="lab-score"></span>
         </div>
       </article>
-      <article><span class="label">WHERE IT BREAKS</span><div id="failure">Counterfactual answers can sound convincing while relying on invented assumptions. Real situations contain hidden variables, interacting causes and uncertainty. Changing one factor may also change others. A model may confuse correlation with causation, overlook alternative explanations, or claim certainty about an event that can never be observed. Good causal reasoning needs an explicit model, evidence and honest limits.</div></article>
+      <article><span class="label">WHERE IT BREAKS</span><div id="failure">AI-generated hypotheses can be obvious, untestable, or based on patterns that disappear outside the original dataset. A system may invent supporting papers, overlook confounding variables, or keep defending an idea after contradictory evidence appears. A result is not reliable merely because code ran or a paper was drafted. Discovery requires reproducible methods, independent validation, and honest reporting of negative results.</div></article>
     </div>
     <div class="drop-footer">
-      <div class="takeaway-wrap"><span class="label">TAKEAWAY</span><strong id="takeaway">A useful explanation does more than describe what happened: it tests which changes would have made a difference.</strong></div>
+      <div class="takeaway-wrap"><span class="label">TAKEAWAY</span><strong id="takeaway">A new idea becomes scientific knowledge only when it risks being wrong—and survives a fair test.</strong></div>
       <div class="day-controls">
         <button class="day-btn" id="prevDay">← Previous</button>
-        <span id="dayStatus">DAY 44 OF 44</span>
+        <span id="dayStatus">DAY 46 OF 46</span>
         <button class="day-btn" id="nextDay">Next →</button>
       </div>
       <button class="primary small" id="saveToday">Save to notebook</button>
@@ -142,6 +142,8 @@
     <article class="archive-card" data-i="41"><div class="num">DAY 42 · 30 Nov 2026 <span class="status-pill live">PUBLISHED</span></div><h3>Can we understand what happens inside an AI?</h3><p>An AI can give a correct answer for reasons we do not understand. Mechanistic interpretability tries to open that black box.</p><a class="archive-link" href="days/day-42/">Open day →</a></article>
     <article class="archive-card" data-i="42"><div class="num">DAY 43 · 2 Dec 2026 <span class="status-pill live">PUBLISHED</span></div><h3>Can an AI understand what someone else believes?</h3><p>The world contains facts. Other people contain beliefs—and those beliefs can be wrong.</p><a class="archive-link" href="days/day-43/">Open day →</a></article>
     <article class="archive-card" data-i="43"><div class="num">DAY 44 · 5 Dec 2026 <span class="status-pill live">PUBLISHED</span></div><h3>Can an AI explain what would have happened otherwise?</h3><p>Knowing what happened is not the same as knowing what caused it—or what would have happened if one thing changed.</p><a class="archive-link" href="days/day-44/">Open day →</a></article>
+    <article class="archive-card" data-i="44"><div class="num">DAY 45 · 10 Dec 2026 <span class="status-pill live">PUBLISHED</span></div><h3>Can an AI know when it might be wrong?</h3><p>A confident answer and a reliable answer are not the same thing. Intelligence also requires recognising uncertainty.</p><a class="archive-link" href="days/day-45/">Open day →</a></article>
+    <article class="archive-card" data-i="45"><div class="num">DAY 46 · 12 Dec 2026 <span class="status-pill live">PUBLISHED</span></div><h3>Can an AI discover something it was never taught?</h3><p>An intelligent system should do more than retrieve known answers. Can it form a new hypothesis, test it, and change its mind when the evidence disagrees?</p><a class="archive-link" href="days/day-46/">Open day →</a></article>
   </div>
   <noscript>
     <p class="eyebrow" style="margin-top:1rem">JavaScript is optional. The current day and published archive remain readable without it.</p>
@@ -163,5 +165,5 @@
 
 <div id="modal" class="modal hidden"><div class="modal-card"><button class="close" id="closeModal">×</button><div id="modalBody"></div></div></div>
 <footer>ONE IDEA / DAY · AI, INTELLIGENCE & AGI · <a href="https://github.com/boutsoniya/AGI">GitHub</a></footer>
-<script src="app.js?v=20261210-1" defer></script>
+<script src="app.js?v=20261212-1" defer></script>
 </body></html>
